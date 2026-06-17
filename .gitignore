@@ -1,0 +1,16 @@
+# Output files containing personal data (student names, NISN) — never commit these
+*.xlsx
+*.xls
+*.csv
+data.json
+output/
+ 
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+venv/
+.env
+ 
+# OS
+.DS_Store
